@@ -18,7 +18,7 @@ The biggest challenges I anticipate include the mechanical design to fit everyth
 ## Team
 
 [@ahakim](https://www.build18.org/garage/profile/ahakim/) |
---- | --- 
+--- |
 <img src="https://github.com/cmubuild18/Build18/assets/44073041/64baaec5-cea2-4055-9d2c-94d6bef2a306" width="100">|
 ## Parts
 
