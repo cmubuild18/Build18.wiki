@@ -11,7 +11,7 @@ The user lays out the cloth flat, and the robot simulates a series of movements 
 
 [@devanka](https://www.build18.org/garage/profile/devanka/)
 --- |
-<img src="https://github.com/cmubuild18/Build18/assets/44073041/9c194ed5-e0ba-4ab5-8879-c00299b7ea78" height ="100">|
+<img src="https://github.com/cmubuild18/Build18/assets/44073041/9c194ed5-e0ba-4ab5-8879-c00299b7ea78" width ="100">|
 ## Parts
 
 
