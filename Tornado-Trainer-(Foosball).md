@@ -1,4 +1,4 @@
-# TicTacTerminal
+# Tornado Trainer (Foosball)
 Created on 15 Nov 2021
 
 ### Challenge your robot overlords to foosball, and use the training to dominate humans
