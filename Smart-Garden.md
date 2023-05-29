@@ -11,7 +11,7 @@ We will use sensors and automated systems along with vertical garden architectur
 
 [@sophiali](https://www.build18.org/garage/profile/sophiali/) | [@sshriram](https://www.build18.org/garage/profile/sshriram/) | [@byohanne](https://www.build18.org/garage/profile/byohanne/) | [@ssbhanda](https://www.build18.org/garage/profile/ssbhanda/) 
 --- | --- | --- | --- 
-![image](https://github.com/cmubuild18/Build18/assets/130887730/a41bc6ef-9394-4a67-855c-3929a1b96a5c) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/4f383cfd-93bf-42a4-a4cb-3c462e2a34e1) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/87890ca1-e063-40fa-ab39-a379da986673) | <img width="200" alt="id_1614 (Custom) (1)" src="https://github.com/cmubuild18/Build18/assets/130887730/c4088c8c-d620-43c5-94eb-a24b92de8a3a">
+![image](https://github.com/cmubuild18/Build18/assets/130887730/a41bc6ef-9394-4a67-855c-3929a1b96a5c) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/4f383cfd-93bf-42a4-a4cb-3c462e2a34e1) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/87890ca1-e063-40fa-ab39-a379da986673) | <img width="300" alt="id_1614 (Custom) (1)" src="https://github.com/cmubuild18/Build18/assets/130887730/c4088c8c-d620-43c5-94eb-a24b92de8a3a">
 
 parts list: https://www.amazon.com/hz/wishlist/ls/35FJ8CXA7IYGJ?ref_=wl_share
 
