@@ -10,7 +10,7 @@ Have you ever struggled? To toast your bagel has never been an easy feat, but th
 
 [@wanyic](https://www.build18.org/garage/profile/wanyic/) | [@jchoffma](https://www.build18.org/garage/profile/jchoffma/) | [@taikens](https://www.build18.org/garage/profile/taikens/) | [@jyordy](https://www.build18.org/garage/profile/jyordy/) | [@beblanch](https://www.build18.org/garage/profile/beblanch/)
 --- | --- | --- | --- | --- 
-![image](https://github.com/cmubuild18/Build18/assets/130887730/e531251e-d367-43b0-8086-4080a6855f18) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/2685c2d9-2c8f-4e66-ba86-ce0f85fc49d2) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/a97e2a86-c402-455e-bebb-2efa114d62e0) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/42e6ab93-44b1-402c-93be-9136247b0967) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/9adbb08c-1bbf-4edc-a211-87e10db33a0a)
+<img width="150" alt="id_1614 (Custom) (1)" src=https://github.com/cmubuild18/Build18/assets/130887730/e531251e-d367-43b0-8086-4080a6855f18> | <img width="150" alt="id_1614 (Custom) (1)" src=https://github.com/cmubuild18/Build18/assets/130887730/2685c2d9-2c8f-4e66-ba86-ce0f85fc49d2> | <img width="150" alt="id_1614 (Custom) (1)" src=https://github.com/cmubuild18/Build18/assets/130887730/a97e2a86-c402-455e-bebb-2efa114d62e0> | <img width="150" alt="id_1614 (Custom) (1)" src=https://github.com/cmubuild18/Build18/assets/130887730/42e6ab93-44b1-402c-93be-9136247b0967> | <img width="150" alt="id_1614 (Custom) (1)" src=https://github.com/cmubuild18/Build18/assets/130887730/9adbb08c-1bbf-4edc-a211-87e10db33a0a>
 
 
 
