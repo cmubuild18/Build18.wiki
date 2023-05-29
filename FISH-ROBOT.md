@@ -13,8 +13,7 @@ rudimentary parts list posted, further parts available upon request (but we plan
 
 [@edwardli](https://www.build18.org/garage/profile/tanvib/) | [@kjnewman](https://www.build18.org/garage/profile/gmoyer/)
 --- | --- 
-![image](https://github.com/cmubuild18/Build18/assets/130887730/5fe91bd5-7e2a-47c7-bed2-b7d5282e4595) | 
-![image](https://github.com/cmubuild18/Build18/assets/130887730/ec4dd99c-ba2a-46f6-8b32-0be12eac927e)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/5fe91bd5-7e2a-47c7-bed2-b7d5282e4595) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/ec4dd99c-ba2a-46f6-8b32-0be12eac927e)
 
 ## Parts
 
