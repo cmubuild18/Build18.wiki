@@ -9,7 +9,7 @@ We will use sensors and automated systems along with vertical garden architectur
 
 ## Team
 
-[@sophiali](https://www.build18.org/garage/profile/sophiali/) | [@sshriram](https://www.build18.org/garage/profile/sshriram/) | [@byohanne](https://www.build18.org/garage/profile/byohanne/) | [@ssbhanda] (<img width="50" alt="id_0 (Custom)" src=https://www.build18.org/garage/profile/ssbhanda/>) 
+[@sophiali](https://www.build18.org/garage/profile/sophiali/) | [@sshriram](https://www.build18.org/garage/profile/sshriram/) | [@byohanne](https://www.build18.org/garage/profile/byohanne/) | [@ssbhanda] () 
 --- | --- | --- | --- 
 ![image](https://github.com/cmubuild18/Build18/assets/130887730/a41bc6ef-9394-4a67-855c-3929a1b96a5c) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/4f383cfd-93bf-42a4-a4cb-3c462e2a34e1) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/87890ca1-e063-40fa-ab39-a379da986673) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/c4088c8c-d620-43c5-94eb-a24b92de8a3a)
 
