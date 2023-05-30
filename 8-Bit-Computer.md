@@ -1,7 +1,7 @@
 # 8-Bit Computer
 Created on 09 Nov 2021
 
-**John Von Neumann FTW!**
+### John Von Neumann FTW!
 
 <img height ="500" src="https://github.com/cmubuild18/Build18/assets/130887730/567ff745-1ed6-4e46-b104-1c0a10b051a2">
 
