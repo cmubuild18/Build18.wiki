@@ -1,7 +1,7 @@
 # Catanator
 Created on 10 Nov 2021
 
-**settle those catans better than ever before**
+### settle those catans better than ever before
 
 ![image](https://github.com/cmubuild18/Build18/assets/130887730/f88434b3-892e-4107-a967-39b5d373247d)
 
