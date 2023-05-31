@@ -14,7 +14,7 @@ This attachment consists of 3 big ideas: Using an IR camera and computer vision 
 
 Header A | Header B | Header A | Header B | Header A
 --- | --- | --- | --- | ---
-<img width="100" src=""> | <img width="100" src=""> | <img width="100" src=""> | <img width="100" src=""> | <img width="100" src="">
+<img width="100" src="https://build18garage.s3.amazonaws.com/users/zhejiay/avatar/id_1620?versionId=Yrq_1piLko35GNCtdO.7__GDiisSbXQv"> | <img width="100" src=""> | <img width="100" src=""> | <img width="100" src=""> | <img width="100" src="">
 
 ## Parts
 
