@@ -13,7 +13,7 @@ Motorized roller skates will in their core, be roller skates. Each shoe will hav
 
 [@dswu](https://www.build18.org/garage/profile/dswu/) | [@efu](https://www.build18.org/garage/profile/efu/)
 --- | --- 
-<img width="100" src="https://github.com/cmubuild18/Build18/assets/130887730/ec22525d-fe0b-409a-9d14-5b539f0536e9"> | <img width="100" src="https://github.com/cmubuild18/Build18/assets/130887730/95e6dddb-82d5-4602-a809-725fa1ef8328"> 
+<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/ec22525d-fe0b-409a-9d14-5b539f0536e9"> | <img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/95e6dddb-82d5-4602-a809-725fa1ef8328"> 
 
 ## Parts
 
