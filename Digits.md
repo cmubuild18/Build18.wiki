@@ -3,6 +3,8 @@ Created on 08 Nov 2021
 
 ### Need to be contactless due to COVID? Or take a picture without taking out your phone? We have you covered!
 
+![image](https://github.com/cmubuild18/Build18/assets/130887730/205642ad-78e8-4903-8c97-d4fb1f2f1176)
+
 We want to build a system that connects the digital world to the physical, allowing the user to project and use various applications, like a calculator or photo gallery, onto a surface (i.e. the wall, a hand). This system is intuitive, portable, and versatile, allowing you to use the world around you as your digital playground. The world is your canvas. All you need is what has always been right in front of you: your DIGITS.
 
 ## Team
