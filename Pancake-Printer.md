@@ -2,7 +2,7 @@
 Created on 19 Oct 2021
 
 ### Creating art, one drop of batter at a time
-![image](https://github.com/cmubuild18/Build18/assets/130887730/2343a653-1102-4727-84a2-a20861f1f61b)
+<img width="500" src="https://github.com/cmubuild18/Build18/assets/130887730/2343a653-1102-4727-84a2-a20861f1f61b">
 
 We plan on making a laser-cutter-style machine that deposits pancake batter in order to make a uniquely shaped pancake.
 
