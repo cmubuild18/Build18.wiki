@@ -41,6 +41,7 @@ Preferred Vendor Budget Bonus: |   |   | $50.00
 Remaining Budget: |   |   | $152.05
 
 ## Photos
+
 <img width="250" src="">
 <img width="250" src="">
 <img width="250" src="">
