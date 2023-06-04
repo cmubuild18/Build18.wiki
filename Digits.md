@@ -39,7 +39,16 @@ Preferred Vendor Budget Bonus: |   |   | $50.00
 Remaining Budget: |   |   | $118.20
 
 ## Photos
-![image](https://github.com/cmubuild18/Build18/assets/130887730/6b9e203c-5596-48a4-bfd0-20cdace0be35)
+
+<img width="100" src="https://github.com/cmubuild18/Build18/assets/130887730/6b9e203c-5596-48a4-bfd0-20cdace0be35">
+<img width="100" src="">
+<img width="100" src="">
+<img width="100" src="">
+<img width="100" src="">
+<img width="100" src="">
+<img width="100" src="">
+<img width="100" src="">
+<img width="100" src="">
 ![image](https://github.com/cmubuild18/Build18/assets/130887730/d30d7c1b-00f0-4b06-b44b-a5db399aea56)
 ![image](https://github.com/cmubuild18/Build18/assets/130887730/43d47ae5-d2f8-4ecc-978d-555641af5fb0)
 ![image](https://github.com/cmubuild18/Build18/assets/130887730/d4c60303-bdec-4e41-ad77-49da873d8ab2)
