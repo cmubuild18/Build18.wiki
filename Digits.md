@@ -11,7 +11,7 @@ We want to build a system that connects the digital world to the physical, allow
 
 [@aduong](https://www.build18.org/garage/profile/aduong/) | [@ankitac](https://www.build18.org/garage/profile/ankitac/) | [@nvfeng](https://www.build18.org/garage/profile/nvfeng/) | [@sanshu](https://www.build18.org/garage/profile/sanshu/) | [@tsethi2](https://www.build18.org/garage/profile/tsethi2/)
 --- | --- | --- | --- | ---
-<img width="100" src="https://github.com/cmubuild18/Build18/assets/130887730/2b653bc7-d7f2-466f-b97b-74340b571129"> | <img width="100" src="https://github.com/cmubuild18/Build18/assets/130887730/014625cc-256f-4b06-b45d-e4919126f675"> | <img width="100" src="https://github.com/cmubuild18/Build18/assets/130887730/1dc19fda-0866-4edd-a236-57be47fa06eb"> | <img width="100" src="https://github.com/cmubuild18/Build18/assets/130887730/829a6a72-592b-4178-a00f-f8333b3357b8"> | <img width="100" src="https://github.com/cmubuild18/Build18/assets/130887730/4f4f6347-cde6-40ad-9c37-fb3c0ed147f7">
+<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/2b653bc7-d7f2-466f-b97b-74340b571129"> | <img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/014625cc-256f-4b06-b45d-e4919126f675"> | <img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/1dc19fda-0866-4edd-a236-57be47fa06eb"> | <img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/829a6a72-592b-4178-a00f-f8333b3357b8"> | <img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/4f4f6347-cde6-40ad-9c37-fb3c0ed147f7">
 
 
 ## Parts
