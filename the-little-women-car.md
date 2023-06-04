@@ -11,7 +11,7 @@ take an electric toy car, then make it self-driving (so that way our kids never 
 ## Team
 
 [@ritaz](https://www.build18.org/garage/profile/ritaz/) | [@tinghuah](https://www.build18.org/garage/profile/tinghuah/) | [@ipdong](https://www.build18.org/garage/profile/ipdong/) | [@daggarwa](https://www.build18.org/garage/profile/daggarwa/)
---- | --- | --- | --- | ---
+--- | --- | --- | --- 
 <img width="100" src="https://github.com/cmubuild18/Build18/assets/130887730/6fb21fa9-517c-4bd7-bc15-1d3cce7e5221"> | <img width="100" src="https://github.com/cmubuild18/Build18/assets/130887730/30ff22e5-be41-44fb-a4d5-5c818a1e60ab"> | <img width="100" src="https://github.com/cmubuild18/Build18/assets/130887730/bc59a2dc-2245-4e8a-b210-91fe47d10a60"> | <img width="100" src="https://github.com/cmubuild18/Build18/assets/130887730/a7bb4862-acbf-4901-be0d-047466b0a616">
 
 ## Parts
