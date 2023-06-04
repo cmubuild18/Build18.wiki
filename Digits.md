@@ -39,4 +39,24 @@ Preferred Vendor Budget Bonus: |   |   | $50.00
 Remaining Budget: |   |   | $118.20
 
 ## Photos
-![image](https://github.com/cmubuild18/Build18/assets/130887730/8ff121e7-e7ad-44d7-acc7-baf2f0a7ddcc)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/6b9e203c-5596-48a4-bfd0-20cdace0be35)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/d30d7c1b-00f0-4b06-b44b-a5db399aea56)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/43d47ae5-d2f8-4ecc-978d-555641af5fb0)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/d4c60303-bdec-4e41-ad77-49da873d8ab2)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/fb6891c3-9a2a-44c6-a784-4353d2607bfc)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/33d77bda-1d1e-4d62-a7b3-a92b9b574754)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/4eca39f1-3db4-4020-8e58-dca0e8ec08cd)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/11ca33c3-544b-4d10-aaed-dc879a62e670)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/a191b0f3-2546-4365-a2ba-4d83566b8f19)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/f9adeab2-2781-4094-a7e4-f0e1a0589f42)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/c22d7bad-ba18-4972-ba46-d69d03809c33)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/e25e591f-1035-4f4f-8a72-b0e670f8315c)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/c283f639-ecb1-4c46-9690-15dd70780997)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/effe3493-0984-4a51-935d-405be4959771)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/26475a30-ae64-44a5-9b79-829698faec40)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/2fff7de5-0d14-4ad7-bfa8-61992f92e585)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/cef3c3e1-0e30-41ae-8d2f-1cb8ff665d91)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/ed564a2a-b231-4f9d-9362-a31aad7b8c6f)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/f4a714d8-a1f7-4434-aa9b-6cc90720317e)
+![image](https://github.com/cmubuild18/Build18/assets/130887730/b4f20e11-1c5c-4ad2-9dae-07cc1b843dbd)
+
