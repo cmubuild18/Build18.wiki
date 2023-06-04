@@ -89,4 +89,3 @@ Remaining Budget: |   |   | $152.05
 <img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/b74c7b11-2a5c-4115-a682-4166b258c8dc">
 <img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/d2d61447-3779-4111-a836-34ba5717c074">
 <img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/7f9cd6d3-4ccb-4ad6-80c3-7e2a561bcbc8">
-
