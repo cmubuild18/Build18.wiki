@@ -41,17 +41,29 @@ Remaining Budget: |   |   | $118.20
 ## Photos
 
 <img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/6b9e203c-5596-48a4-bfd0-20cdace0be35">
-
-![image](https://github.com/cmubuild18/Build18/assets/130887730/d30d7c1b-00f0-4b06-b44b-a5db399aea56)
-![image](https://github.com/cmubuild18/Build18/assets/130887730/43d47ae5-d2f8-4ecc-978d-555641af5fb0)
-![image](https://github.com/cmubuild18/Build18/assets/130887730/d4c60303-bdec-4e41-ad77-49da873d8ab2)
-![image](https://github.com/cmubuild18/Build18/assets/130887730/fb6891c3-9a2a-44c6-a784-4353d2607bfc)
-![image](https://github.com/cmubuild18/Build18/assets/130887730/33d77bda-1d1e-4d62-a7b3-a92b9b574754)
-![image](https://github.com/cmubuild18/Build18/assets/130887730/4eca39f1-3db4-4020-8e58-dca0e8ec08cd)
-![image](https://github.com/cmubuild18/Build18/assets/130887730/11ca33c3-544b-4d10-aaed-dc879a62e670)
-![image](https://github.com/cmubuild18/Build18/assets/130887730/a191b0f3-2546-4365-a2ba-4d83566b8f19)
-![image](https://github.com/cmubuild18/Build18/assets/130887730/f9adeab2-2781-4094-a7e4-f0e1a0589f42)
-![image](https://github.com/cmubuild18/Build18/assets/130887730/c22d7bad-ba18-4972-ba46-d69d03809c33)
+<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/d30d7c1b-00f0-4b06-b44b-a5db399aea56">
+<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/43d47ae5-d2f8-4ecc-978d-555641af5fb0">
+<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/d4c60303-bdec-4e41-ad77-49da873d8ab2">
+<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/fb6891c3-9a2a-44c6-a784-4353d2607bfc">
+<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/33d77bda-1d1e-4d62-a7b3-a92b9b574754">
+<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/4eca39f1-3db4-4020-8e58-dca0e8ec08cd">
+<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/11ca33c3-544b-4d10-aaed-dc879a62e670">
+<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/a191b0f3-2546-4365-a2ba-4d83566b8f19">
+<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/f9adeab2-2781-4094-a7e4-f0e1a0589f42">
+<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/c22d7bad-ba18-4972-ba46-d69d03809c33">
+<img width="250" src="">
+<img width="250" src="">
+<img width="250" src="">
+![image]()
+![image]()
+![image]()
+![image]()
+![image]()
+![image]()
+![image]()
+![image]()
+![image]()
+![image]()
 ![image](https://github.com/cmubuild18/Build18/assets/130887730/e25e591f-1035-4f4f-8a72-b0e670f8315c)
 ![image](https://github.com/cmubuild18/Build18/assets/130887730/c283f639-ecb1-4c46-9690-15dd70780997)
 ![image](https://github.com/cmubuild18/Build18/assets/130887730/effe3493-0984-4a51-935d-405be4959771)
