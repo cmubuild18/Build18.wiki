@@ -39,10 +39,10 @@ Preferred Vendor Budget Bonus: |   |   | $50.00
 Remaining Budget: |   |   | $8.02
 
 ## Photos
+<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/c1c14604-ee5c-4b0e-8981-541ef87e9cbe">
+<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/41b25b01-02db-47a2-8445-9ff164535369">
+<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/74a49cdf-3b1a-41fc-a88f-ef9298d281bb">
 <img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/879a6e65-a84c-4f70-bd70-eafc06291e75">
 <img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/35cce001-77d3-4763-9db1-c7a26a547135">
 <img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/212d6d09-b330-4ec0-9dd4-dc37eeb3c664">
 <img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/52c5b37e-3e81-4553-a224-5c2bb25bb81f">
-<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/c1c14604-ee5c-4b0e-8981-541ef87e9cbe">
-<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/41b25b01-02db-47a2-8445-9ff164535369">
-<img width="250" src="https://github.com/cmubuild18/Build18/assets/130887730/74a49cdf-3b1a-41fc-a88f-ef9298d281bb">
