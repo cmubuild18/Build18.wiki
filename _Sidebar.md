@@ -7,3 +7,5 @@
 * [Supporters](https://github.com/cmubuild18/Build18/wiki/For-the-Supporters)
 
 ### [Contact](https://github.com/cmubuild18/Build18/wiki/Contact)
+
+### [FAQ](https://github.com/cmubuild18/Build18/wiki/FAQ)
