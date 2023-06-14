@@ -1,10 +1,19 @@
 **Got a question? Just send us an email at [build18-officers@lists.andrew.cmu.edu](mailto:build18-officers@lists.andrew.cmu.edu).**
 
 ### Build18 Chairs
+| ![image](https://github.com/cmubuild18/Build18/assets/130887730/ef242c75-d4a6-4606-bcbc-e4e05af38978)| ![image](https://github.com/cmubuild18/Build18/assets/130887730/48a8faca-b95a-44d2-b66d-afac9c036e83)|![image](https://github.com/cmubuild18/Build18/assets/130887730/587a1a4a-438a-4a94-b356-395658098410)|
+| -------------- | -------------- | -------------- |
+| Claire Hu      | Thomas Kang    | David Wu    | 
+| [cyhu@andrew.cmu.edu](mailto:cyhu@andrew.cmu.edu) | [thomaska@andrew.cmu.edu](mailto:thomaska@andrew.cmu.edu) | [dswu@andrew.cmu.edu](mailto:dswu@andrew.cmu.edu) | 
+
+
 
 
 ### Build18 Officers
-
+| Header A       | Header B       | Header A       | Header B       |
+| -------------- | -------------- | -------------- | -------------- |
+| row 1 col 1    | row 1 col 2    | row 1 col 1    | row 1 col 2    |
+| row 1 col 1    | row 1 col 2    | row 1 col 1    | row 1 col 2    |
 
 ### Faculty Advisor
 
