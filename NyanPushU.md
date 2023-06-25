@@ -1,6 +1,9 @@
 # NyanPushU
 
 ### our robot yeetus deletus the items off the table
+
+![image](https://github.com/cmubuild18/Build18/assets/130887730/0f9e7c65-0f39-4507-b5e8-4007bdc88345)
+
 Identifies and yeets anything off the table using CV and motion planning Chases lasers Aggressively and adorably meows Avoids falling off table Interactive tail based on cat’s mood
 
 https://www.youtube.com/watch?v=JAEbJs-rnVc
