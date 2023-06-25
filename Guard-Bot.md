@@ -4,6 +4,8 @@ Created on 18 Oct 2021
 
 ### A guard robot that patrols the building and sends alerts upon encountering suspicious strangers
 
+![image](https://github.com/cmubuild18/Build18/assets/130887730/df842034-bdca-40ad-bb2f-fcc4447cd5f5)
+
 A robot that is programmed to 1) patrolling a building 2) send alerts to servo when it discovers suspicious strangers is 3) send warnings during emergencies 4) possibly more fun functions!
 
 ## Team
