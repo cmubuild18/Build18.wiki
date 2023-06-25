@@ -11,6 +11,16 @@ We want to build a table with a built-in wireless charger that can find where yo
 
 [@jak2](https://www.build18.org/garage/profile/jak2/) | [@yucongw](https://www.build18.org/garage/profile/yucongw/) | [@yixuanl2](https://www.build18.org/garage/profile/yixuanl2/)
 --- | --- | --- 
-<img height ="100" src=""> | <img height ="100" src=""> | <img height ="100" src="">
+<img height ="100" src="https://github.com/cmubuild18/Build18/assets/130887730/44f29fc7-2015-4ab3-bed3-ef31d8defd46"> | <img height ="100" src="https://github.com/cmubuild18/Build18/assets/130887730/acbf6012-bf3f-4cb8-a230-8587bdb31d9e"> | <img height ="100" src="https://github.com/cmubuild18/Build18/assets/130887730/9b09109a-1024-433e-8d2c-df6f731820bd">
 
 ## Parts
+
+Part | Cost | Quantity | Total
+-- | -- | -- | --
+Project Totals: |   | 0 | $0
+Track 2 Base Budget: |   |   | $300.00
+Preferred Vendor Budget Bonus: |   |   | $50.00
+Remaining Budget: |   |   | $350.00
+
+## Photos
+No available photos.
