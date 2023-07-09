@@ -16,7 +16,15 @@ After the user selects a recipe, the phone will display step by step instruction
 
 The system also consists of a smart load scale connected to the phone app. The user simply adds the ingredient to the scale and the app will indicate when there is enough
 
-## Team 
+## Team
+
+@rdhesika | @rkjain
+--- | --- 
+![id_990 (Custom)](https://github.com/cmubuild18/Build18/assets/130887730/182b6eb4-bb8c-44ed-a458-c4485995c9e1) | ![id_993 (Custom)](https://github.com/cmubuild18/Build18/assets/130887730/c2403217-b053-42a2-9e30-6f3d0dfbf3f3)
+
+
+
+
 ## Parts
 
 <html>
