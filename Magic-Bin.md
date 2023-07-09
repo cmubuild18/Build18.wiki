@@ -11,6 +11,10 @@ Magic Bin is a self-sorting recycling bin that detects the item through Google C
 
 ## Team
 
+[@shingk](https://www.build18.org/garage/profile/shingk/) | [@minjunes](https://www.build18.org/garage/profile/minjunes/) | [@jongminy](https://www.build18.org/garage/profile/jongminy/) | [@sajansha](https://www.build18.org/garage/profile/sajansha/) | [@lblackwe](https://www.build18.org/garage/profile/lblackwe/)
+--- | --- | --- | --- | --- 
+![image](https://github.com/cmubuild18/Build18/assets/130887730/041c44af-97de-4111-8ec9-5ac88fc681a0) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/89b789fd-69c8-4c96-9791-9d10b0f30418) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/674f5e6b-61f8-425b-8863-6cbc5bc2bd10) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/aebad207-abfe-4f8e-88e8-984458e6d8cd) | ![image](https://github.com/cmubuild18/Build18/assets/130887730/fd8539ac-8943-4cbd-84bc-c27965998641)
+
 <html>
 <body>
 <!--StartFragment-->
