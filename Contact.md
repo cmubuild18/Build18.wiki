@@ -9,8 +9,9 @@
 
 
 
+
 ### Build18 Officers
-|![jason (Custom)](https://github.com/cmubuild18/Build18/assets/130887730/42df2583-f337-4aa5-ac96-06667308b32d)|![varun (Custom)](https://github.com/cmubuild18/Build18/assets/130887730/6659cdb2-2303-40fd-aaf9-18d035567109)|![perrin (Custom)](https://github.com/cmubuild18/Build18/assets/130887730/c04ac459-0816-4926-85fa-f3a2b4d483d1)|![nicole1](https://github.com/cmubuild18/Build18/assets/130887730/f00bf20d-e269-4351-a9c7-4ecd484fce9c)|![seb (Custom)](https://github.com/cmubuild18/Build18/assets/130887730/7c806028-6e62-474f-8c39-cd736333d2d2)|
+|![jason (Custom)](https://github.com/cmubuild18/Build18/assets/130887730/42df2583-f337-4aa5-ac96-06667308b32d)|![varun (Custom)](https://github.com/cmubuild18/Build18/assets/130887730/6659cdb2-2303-40fd-aaf9-18d035567109)|![perrin (Custom)](https://github.com/cmubuild18/Build18/assets/130887730/c04ac459-0816-4926-85fa-f3a2b4d483d1)|![nicole](https://github.com/cmubuild18/Build18/assets/130887730/7ea0593e-37dd-444e-af1b-34bf1cdad5db)|![seb (Custom)](https://github.com/cmubuild18/Build18/assets/130887730/7c806028-6e62-474f-8c39-cd736333d2d2)|
 | -------------- | -------------- | -------------- | -------------- |-------------- |
 | Jaesup Kim    | Varun Kumar    | Perrin Tong    | Nicole Feng    | Sebastian Perez|
 | jaesupk@andrew.cmu.edu    | [varunk2@andrew.cmu.edu](mailto:varunk2@andrew.cmu.edu)    | [yiuchunt@andrew.cmu.edu](mailto:yiuchunt@andrew.cmu.edu)    | nvfeng@andrew.cmu.edu    | [saperez@andrew.cmu.edu](mailto:saperez@andrew.cmu.edu)               |
