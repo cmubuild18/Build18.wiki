@@ -16,7 +16,8 @@
 | Jaesup Kim    | Varun Kumar    | Perrin Tong    | Nicole Feng    | Sebastian Perez|
 | jaesupk@andrew.cmu.edu    | [varunk2@andrew.cmu.edu](mailto:varunk2@andrew.cmu.edu)    | [yiuchunt@andrew.cmu.edu](mailto:yiuchunt@andrew.cmu.edu)    | nvfeng@andrew.cmu.edu    | [saperez@andrew.cmu.edu](mailto:saperez@andrew.cmu.edu)               |
 
-|![ben1](https://github.com/cmubuild18/Build18/assets/130887730/5517c07a-5aee-449a-95cf-40167d9cf49d)|![zhe](https://github.com/cmubuild18/Build18/assets/130887730/0b225f2a-d89c-4509-8891-73f7aa19abd1)|
+
+|![ben-fotor-20230921153627](https://github.com/cmubuild18/Build18/assets/130887730/d009b361-103c-40f4-bfde-d89338ddc9dd)|![zhe](https://github.com/cmubuild18/Build18/assets/130887730/0b225f2a-d89c-4509-8891-73f7aa19abd1)|
 | -------------- | -------------- |
 | Ben Sun | Zhejia Yang |
 | [bojuns@andrew.cmu.edu](mailto:bojuns@andrew.cmu.edu) | [zhejiay@andrew.cmu.edu](mailto:zhejiay@andrew.cmu.edu) |
