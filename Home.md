@@ -1,4 +1,4 @@
-<div align=”center”><img src="https://github.com/cmubuild18/Build18/assets/44073041/6f5c4b01-b40a-4b19-b2a3-314931377705" width="100%">]</div>
+<div align=”center”><img src="https://github.com/cmubuild18/Build18/assets/44073041/6f5c4b01-b40a-4b19-b2a3-314931377705" width="50%"></div>
 
 # **Welcome to the Build18 wiki!**
 
