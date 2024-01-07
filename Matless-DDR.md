@@ -2,11 +2,15 @@
 
 ### SHORT description
 
-PICTURE
+HEADLINE PICTURE
 
 LONG DESCRIPTION
 
 ## TEAM
+A, B, C
+
+## BUILDWEEK PICTURES 
+(Google Drive URL)
 
 ## PARTS
 
