@@ -1,4 +1,4 @@
-<img src="https://github.com/cmubuild18/Build18/assets/44073041/6f5c4b01-b40a-4b19-b2a3-314931377705" width="200px">
+<img src="https://github.com/cmubuild18/Build18/assets/44073041/6f5c4b01-b40a-4b19-b2a3-314931377705" width="100%">
 
 # **Welcome to the Build18 wiki!**
 
