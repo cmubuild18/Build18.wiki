@@ -1,18 +1,27 @@
 # Matless DDR
 
-### SHORT description
+### We engineered a matless version of Dance Dance Revolution with two play options: one featuring a center-mounted LIDAR and the other utilizing a set of arcade buttons.
 
-HEADLINE PICTURE
+![Thumbnail Image](https://github.com/cmubuild18/Build18/blob/main/2024/Thumbnail%20Image%20of%20your%20Project%20(File%20responses)/Matless%20DDR.png)
 
-LONG DESCRIPTION
+The primary objective of our project was to create a more accessible version of arcade games like Dance Dance Revolution. We aimed to eliminate the need for space-inefficient arcade machines, enabling people to enjoy Dance Dance Revolution without making a purchase. To achieve a 'matless' experience, we incorporated a 360-degree rotating LIDAR sensor. This sensor captures the player's foot movement, interpreting their location as input for the game.
 
-## TEAM
-A, B, C
+In addition to the LIDAR sensor, we implemented an alternative play option using arcade buttons. Utilizing arcade buttons from Adafruit, this second play option includes buttons that light up upon presses, with each press interpreted as input to the game. This dual-play approach also allows for a two-player mode. We employed a Raspberry Pi 4 (RPI4) to manage both the arcade buttons and the LIDAR sensor, collecting data seamlessly.
 
-## BUILDWEEK PICTURES 
-(Google Drive URL)
+For the game interface, we utilized an open-source Dance Dance Revolution (DDR) platform, enhancing the play experience by implementing additional song options. The RPI4 served as the central hub for collecting data from both the arcade buttons and the LIDAR sensor, ensuring smooth integration and operation.
 
-## PARTS
+## Team Members
+
+| Team Member | Photo |
+|-------------|-------|
+| Bill Nace | ![Team Member Photo](https://drive.google.com/open?id=1wESU7f2kH0Evt7VtaFauoSFWVM2vYDd3) |
+| Sun A Cho | ![Team Member Photo](https://drive.google.com/open?id=1VbX7ArNCX4x0WZx41ANPtmjNnCnGu1c4) |
+| Yu Ching Wu | ![Team Member Photo](https://drive.google.com/open?id=1ndqkn3BrQpv5fXvBaLnrDdW4XvE_SLF6) |
+| Alena Lu | ![Team Member Photo](https://drive.google.com/open?id=1Yi2W3mEgqdAuAHl_je4b8AG2CQ11s-qb) |
+## Photos
+
+https://drive.google.com/drive/folders/1zfZxWfYq3LwuQS3do6gc4oHJj-hqkIP_?usp=drive_link
+## Parts
 
 | Part                                                       | Unit Price | Quantity                       | Cost   |   | Needs to be Ordered through Build18? (Y/N) | Part Link                                                                                            |
 |------------------------------------------------------------|------------|--------------------------------|--------|---|--------------------------------------------|------------------------------------------------------------------------------------------------------|
